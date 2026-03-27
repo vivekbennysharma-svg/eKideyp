@@ -114,17 +114,6 @@ Open `http://localhost:5173` in your browser.
 
 ---
 
-## Demo Accounts
-
-The server seeds these accounts on startup (password: `password`):
-
-| Name              | Email                  | Role    |
-|-------------------|------------------------|---------|
-| Dr. Ananya Krishnan | ananya@school.edu    | Teacher |
-| Ravi Shankar      | ravi@student.edu       | Student |
-| Meena Pillai      | meena@student.edu      | Student |
-
----
 
 ## Production Deployment
 
